@@ -30,9 +30,10 @@ export default function NutzungITSection() {
           Software-Updates müssen installiert sein.
         </p>
         <p className="text-gray-700 leading-relaxed">
-          E-Mails und Kalender können auf privaten Geräten synchronisiert
-          werden. Technischer Support steht zur Verfügung, ist für private
-          Geräte jedoch nur eingeschränkt möglich.
+          E-Mails und Kalender der Schule können über den Browser genutzt
+          werden – eine Synchronisation auf dem privaten Gerät ist nicht
+          erforderlich. Technischer Support steht zur Verfügung, ist für
+          private Geräte jedoch nur eingeschränkt möglich.
         </p>
       </div>
 
@@ -54,8 +55,8 @@ export default function NutzungITSection() {
             correct: false,
           },
           {
-            text: "Synchronisation von E-Mail/Kalender möglich",
-            correct: true,
+            text: "E-Mail/Kalender müssen auf dem Gerät synchronisiert werden",
+            correct: false,
           },
         ]}
         onComplete={() => markInteractiveComplete("nutzung-it")}
