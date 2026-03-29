@@ -44,10 +44,14 @@ export default function VerstoesseSection() {
       {/* Rechtliche Grundlagen */}
       <div className="mb-6">
         <h3 className="text-lg font-semibold text-bbw-green-700 mb-2">Rechtliche Grundlagen</h3>
+        <p className="text-gray-700 mb-2">
+          Die BBW hat vom Kanton den Auftrag, eine Nutzungsrichtlinie einzuführen. Diese wird
+          gemäss der rechtlichen Stellung der Schule autonom vollzogen und stützt sich auf die
+          gesetzlichen Grundlagen des Bundes und des Kantons.
+        </p>
         <p className="text-gray-700">
-          Die Nutzungsrichtlinie stützt sich auf verschiedene kantonale Regelungen, darunter das
-          Informations- und Datenschutzgesetz (IDG), das Personalgesetz, das Disziplinarreglement,
-          AISR, BISR und weitere Bestimmungen.
+          Dazu gehören u.a. das Informations- und Datenschutzgesetz (IDG), das Personalgesetz,
+          das Disziplinarreglement, AISR, BISR und weitere Bestimmungen.
         </p>
       </div>
 

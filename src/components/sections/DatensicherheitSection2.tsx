@@ -35,10 +35,22 @@ export default function DatensicherheitSection2() {
         <h3 className="text-lg font-semibold text-bbw-green-700 mb-2">Kommunikation</h3>
         <ul className="list-disc list-inside space-y-1 text-gray-700">
           <li>Die Schul-E-Mail-Adresse darf nur für schulische Korrespondenz verwendet werden.</li>
-          <li>Vertrauliche Nachrichten müssen verschlüsselt versendet werden.</li>
+          <li><strong>E-Mails dürfen nicht an andere (private) Postfächer weitergeleitet werden.</strong></li>
+          <li>Vertrauliche oder höher klassifizierte Nachrichten müssen ausserhalb des EDU-Tenants verschlüsselt versendet werden (Chat, Kanal oder Videoanruf).</li>
+          <li>Vertrauliche und höher klassifizierte Daten dürfen in Teams nicht direkt gepostet, sondern müssen verlinkt werden.</li>
           <li>Bei grossen Verteilern immer BCC verwenden, um E-Mail-Adressen zu schützen.</li>
-          <li>Nur schulische Collaboration-Tools nutzen (z.B. Microsoft Teams).</li>
+          <li>Nur schulische Collaboration-Tools nutzen (z.B. Microsoft Teams). Nicht erlaubt sind z.B. WhatsApp oder Dropbox.</li>
         </ul>
+      </div>
+
+      {/* Netiquette */}
+      <div className="mb-6">
+        <h3 className="text-lg font-semibold text-bbw-green-700 mb-2">Netiquette</h3>
+        <p className="text-gray-700">
+          Alle Beteiligten sind verpflichtet, in digitalen Interaktionen stets respektvoll,
+          sachlich und konstruktiv zu agieren, diskriminierende oder beleidigende Inhalte zu
+          vermeiden, den Datenschutz zu wahren und Spam sowie werbende Inhalte zu unterlassen.
+        </p>
       </div>
 
       {/* 3.8 Netzwerk & verbotene Inhalte */}

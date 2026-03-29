@@ -25,9 +25,10 @@ export default function DatensicherheitSection1() {
           bei USB-Sticks, fremden WLANs und öffentlichen Netzen.
         </p>
         <p className="text-gray-700 leading-relaxed">
-          Schulinterne Daten gehören auf die offiziellen{" "}
-          <strong>BBW-Speicher</strong>: Schulserver, Nextcloud, OneDrive,
-          Teams, SharePoint oder OpenOlat.
+          Schulinterne Daten dürfen ausschliesslich auf den offiziellen{" "}
+          <strong>BBW-Speicherdiensten</strong> abgelegt werden: Schulserver,
+          Nextcloud, OneDrive, Teams, SharePoint oder OpenOlat. Andere
+          Dienste (z.B. Dropbox, Google Drive) sind nicht erlaubt.
         </p>
         <p className="text-gray-700 leading-relaxed">
           <strong>Zugangsdaten</strong> sind streng vertraulich. Konten dürfen
@@ -81,7 +82,7 @@ export default function DatensicherheitSection1() {
       />
 
       <QuizMultipleChoice
-        question="Wo müssen schulinterne Daten gespeichert werden?"
+        question="Wo dürfen schulinterne Daten gespeichert werden?"
         options={[
           { text: "OneDrive / Teams / SharePoint", correct: true },
           { text: "Private Dropbox", correct: false },
@@ -89,7 +90,7 @@ export default function DatensicherheitSection1() {
           { text: "USB-Stick", correct: false },
           { text: "OpenOlat", correct: true },
         ]}
-        explanation="Schulinterne Daten gehören auf offizielle BBW-Speicher: Schulserver, Nextcloud, OneDrive, Teams, SharePoint oder OpenOlat."
+        explanation="Schulinterne Daten dürfen nur auf offiziellen BBW-Speicherdiensten abgelegt werden: Schulserver, Nextcloud, OneDrive, Teams, SharePoint oder OpenOlat."
         onCorrect={() => markQuizPassed("datensicherheit-1")}
       />
     </SectionCard>
